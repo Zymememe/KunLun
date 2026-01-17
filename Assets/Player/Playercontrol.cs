@@ -8,7 +8,7 @@ using System.Collections.Generic;
 
 public class Playercontrol : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     private Rigidbody2D rb;
     private Collider2D coll;
     private SpriteRenderer sprite;
@@ -28,7 +28,7 @@ public class Playercontrol : MonoBehaviour
         anim = GetComponent<Animator>();
     }
 
-    // Update is called once per frame
+
     private void Update()
     {
         dirX = Input.GetAxisRaw("Horizontal");

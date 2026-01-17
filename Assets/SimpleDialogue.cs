@@ -9,7 +9,7 @@ public class SimpleDialogue : MonoBehaviour
     public Text dialogueText;
     public Button nextButton;
 
-    // 你的四句话
+
     private string[] messages = {
         "In a faraway land lies Cherry Valley, once a peaceful place filled with sweet, glowing cherries. These cherries are no ordinary fruit—they contain magical energy that keeps the valley alive.",
         "But one day, the ancient Shadow Machine Factory went haywire. Abandoned saws began to move on their own, and dangerous spikes sprouted from the ground, injuring any intruder. The valley became impassable, and the magic of the cherries is in danger of disappearing.",
@@ -37,7 +37,7 @@ public class SimpleDialogue : MonoBehaviour
         isTyping = true;
         dialogueText.text = "";
 
-        // 逐个字符显示
+
         foreach (char letter in text.ToCharArray())
         {
             dialogueText.text += letter;
@@ -47,7 +47,7 @@ public class SimpleDialogue : MonoBehaviour
         isTyping = false;
         nextButton.interactable = true;
 
-        // 如果是最后一句，改变按钮文字
+
         if (currentMessage == messages.Length - 1)
         {
             nextButton.GetComponentInChildren<Text>().text = "Play";

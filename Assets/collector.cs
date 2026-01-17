@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 public class collector : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     private int cherries = 0;
     [SerializeField] private Text cherriesText;
 
